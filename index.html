@@ -3,13 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fulton: your home base for recomps, decomps and remakes</title>
-<meta name="description" content="Fulton is a free launcher for decompiled and recompiled retro game ports. Find ports, install them, keep them updated and play. Bring your own ROMs. Windows and Mac.">
-<meta property="og:title" content="Fulton: your home base for recomps, decomps and remakes">
+<title>Fulton: Free Launcher for Recomp, Decomp &amp; Remake PC Ports</title>
+<meta name="description" content="Free, open-source launcher for Windows and Mac that finds, installs, updates and runs decomp, recomp and remake PC ports of classic games. Bring your own ROMs.">
+<link rel="canonical" href="https://getfulton.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fulton">
+<meta property="og:title" content="Fulton: Free Launcher for Recomp, Decomp &amp; Remake PC Ports">
 <meta property="og:description" content="A free launcher for decomp and recomp PC ports. Find, install, update and play. Bring your own ROMs.">
 <meta property="og:image" content="https://getfulton.app/img/find.webp">
 <meta property="og:url" content="https://getfulton.app/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Fulton",
+      "url": "https://getfulton.app/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Fulton",
+      "url": "https://getfulton.app/",
+      "description": "Free launcher that finds, installs, updates and launches decomp, recomp and remake PC ports of classic games.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows 10, Windows 11, macOS",
+      "downloadUrl": "https://github.com/TriwindBryan/fulton/releases/latest",
+      "image": "https://getfulton.app/img/find.webp",
+      "author": { "@type": "Person", "name": "Triwind", "url": "https://github.com/TriwindBryan" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+  ]
+}
+</script>
 <style>
 :root{
   --bg:#0e1118; --panel:#161b26; --panel2:#1b2230; --line:#2a3345; --text:#e8ecf4; --mute:#9aa6bd;
@@ -95,7 +123,7 @@ footer a{color:var(--mute)}
   <main id="top">
     <div class="hero">
       <span class="eyebrow">v1.0 · Free · Windows &amp; Mac</span>
-      <h1>Your home base for <span>recomps, decomps and remakes</span></h1>
+      <h1>The free launcher for <span>recomps, decomps and remakes</span></h1>
       <p class="lead">Fulton finds PC ports of classic games, downloads them from their official releases, keeps them updated and launches them. You bring your own ROMs. Fulton does the rest.</p>
       <div class="cta">
         <a class="btn primary" id="dl-main" href="https://github.com/TriwindBryan/fulton/releases/latest">Download Fulton</a>
@@ -106,7 +134,7 @@ footer a{color:var(--mute)}
     </div>
 
     <section id="features">
-      <h2>Everything in one place</h2>
+      <h2>Install, update and launch PC ports in one place</h2>
       <p class="sub">No hunting through GitHub pages, no unzipping into random folders, no guessing which ROM goes where.</p>
       <div class="grid">
         <div class="card"><div class="ico">🔎</div><h3>Find more</h3><p>Browse ports for every console, filter by system, type, status and how recently they were updated, and add one to your shelf.</p></div>
@@ -121,7 +149,7 @@ footer a{color:var(--mute)}
     <section>
       <div class="split">
         <div class="txt">
-          <h3>Find ports for every console</h3>
+          <h3>Find PC ports for N64, GameCube, PlayStation and more</h3>
           <p>From N64 and GameCube to Wii, PlayStation and Xbox 360. See which ports have a Windows or Mac download, and how fresh each one is.</p>
           <p>Ports come from the community catalog and Recompendium.</p>
         </div>
@@ -129,7 +157,7 @@ footer a{color:var(--mute)}
       </div>
       <div class="split" style="grid-template-columns:1fr">
         <div class="txt">
-          <h3>Looks like yours</h3>
+          <h3>Custom themes and backgrounds</h3>
           <p>Choose a theme or build your own, drop in a background picture and fade in color from the corners. Panels follow your colors, so everything matches.</p>
         </div>
         <!-- add a new Customize screenshot here when you have one:
@@ -150,7 +178,7 @@ footer a{color:var(--mute)}
     </section>
 
     <section id="download">
-      <h2>Download</h2>
+      <h2>Download Fulton for Windows or Mac</h2>
       <p class="sub">Fulton is free. Pick your system. Everything is on the project's GitHub releases page.</p>
       <div class="dl">
         <div class="card" id="card-win"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. Get the <b>.msi installer</b> or the <b>portable .exe</b>.</p><p style="margin-top:8px;font-size:14px">Windows may say "Windows protected your PC" because Fulton isn't code-signed yet. Click <b>More info → Run anyway</b>.</p><a class="btn primary" href="https://github.com/TriwindBryan/fulton/releases/latest">Download for Windows</a></div>
@@ -160,10 +188,10 @@ footer a{color:var(--mute)}
     </section>
 
     <section id="faq" class="faq">
-      <h2>Questions</h2>
+      <h2>Fulton FAQ</h2>
       <details><summary>Does Fulton include games or ROMs?</summary><p>No. Fulton comes with no games. You bring ROMs from your own copies, and Fulton downloads the ports from their official GitHub releases.</p></details>
       <details><summary>Is it free?</summary><p>Yes. Fulton is free, and so are the core features. If you enjoy it you can support it on Ko-fi, which helps pay for things like code signing for Windows and Mac.</p></details>
-      <details><summary>Which games work?</summary><p>Decompilation and recompilation ports, and remakes: native PC versions built from the original game's code. Some need ROM files from your own console, and the label on each card says which. Many ports are Windows-only, and Fulton marks the ones without a Mac or Linux download.</p></details>
+      <details><summary>Which games work?</summary><p>Fulton works with native PC ports such as Ship of Harkinian, Zelda 64: Recompiled, Perfect Dark, SpaghettiKart and sm64coopdx. Browse Find more in the app for the full list.</p><p>These are decompilation and recompilation ports, and remakes: native PC versions built from the original game's code. Some need ROM files from your own console, and the label on each card says which. Many ports are Windows-only, and Fulton marks the ones without a Mac or Linux download.</p></details>
       <details><summary>Why does Windows or my Mac warn me?</summary><p>Fulton isn't code-signed, because signing costs money every year and Fulton is a free hobby project. The warnings are expected. The steps above get you past them, and the project's code is public on GitHub if you want to look.</p></details>
       <details><summary>Where do my files and saves go?</summary><p>Fulton keeps everything on your computer. It never moves or deletes your ROM files. Saves are backed up before updates and after you play.</p></details>
       <details><summary>Who makes Fulton?</summary><p>Fulton is designed, tested and maintained by Triwind, a retro gamer of 40+ years. The code was written with the help of an AI assistant (Claude), and every feature, fix and release is decided and tested by Triwind.</p></details>
